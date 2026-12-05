@@ -12,7 +12,7 @@ argon2-cffi>=23.1,<26
 # second time an upper bound here has held the package on a vulnerable line -- `<46` did it before
 # and `<49` did it again -- so the ceiling exists only to match msal's `cryptography<51` and must
 # be raised to follow a fix, never left to block one.
-cryptography>=50,<51
+cryptography>=50,<52
 httpx>=0.27,<1
 PyJWT[crypto]>=2.9,<3
 azure-identity>=1.19,<2
